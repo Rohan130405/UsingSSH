@@ -1,0 +1,1 @@
+In this excercise iam going to connect (push) my local git repo to github using SSH:)
